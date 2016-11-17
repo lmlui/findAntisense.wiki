@@ -3,8 +3,13 @@ BED format was developed to help display genomic data for the UC Santa Cruz Geno
     chr start stop name score strand 
 
 **chr** - name of the chromosome or scaffold.  !! This should match the names in the corresponding fasta file
+
 **start** - starting position of the feature.  
+
 **end** - ending position of the feature
+
 **name** - name of the feature
+
 **score** - A score between 0 and 1000.  This was used to color features in the genome browser different shades.  As a default we use 1000.
+
 **strand** - strand of the feature, either "+" or "-".
