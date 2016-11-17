@@ -1,5 +1,7 @@
 Welcome to the findAntisense wiki!
 
+See [Examples and Use](https://github.com/lmlui/findAntisense/wiki/Examples-and-Use) page.
+
 findAntisense options
 
     -h, --help show this help message and exit
