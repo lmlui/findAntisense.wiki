@@ -1,5 +1,7 @@
 BED format was developed to help display genomic data for the UC Santa Cruz Genome Browser. A detailed description of BED format can be found at the [UCSC Genome Browser website](https://genome.ucsc.edu/FAQ/FAQformat#format1), but here is a brief description.
 
+Comments can be added into the file by starting the line with "#".
+
 Each line of a bed file should look like this:
 
     chr start stop name score strand 
@@ -16,4 +18,3 @@ Each line of a bed file should look like this:
 
 **strand** - strand of the feature, either "+" or "-".
 
-Comments can be added into the file by starting the line with "#".
