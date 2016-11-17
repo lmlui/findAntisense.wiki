@@ -1,5 +1,7 @@
 Example files are in the "Examples" folder.  The Examples folder contains the fasta and [BED files](https://github.com/lmlui/findAntisense/wiki/Bed-files) of the mature ribosomal RNAs from _Pyrobaculum calidifontis_.
 
+**IMPORTANT** The ids in the fasta files should match the corresponding names in the bed file
+
 Basic use:    
 
     python findAntisense.py <sequence query> <fasta file of targets> <bed file containing genomic positions of targets>
