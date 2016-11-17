@@ -1,3 +1,10 @@
-BED format was developed to help display genomic data for the UC Santa Cruz Genome Browser. A detailed description of BED format can be found at the <a href=https://genome.ucsc.edu/FAQ/FAQformat#format1>UCSC Genome Browser website<\a>, but here is a brief description:
+BED format was developed to help display genomic data for the UC Santa Cruz Genome Browser. A detailed description of BED format can be found at the [UCSC Genome Browser website](https://genome.ucsc.edu/FAQ/FAQformat#format1), but here is a brief description:
 
-chr start stop name score strand 
+    chr start stop name score strand 
+
+**chr** - name of the chromosome or scaffold.  !! This should match the names in the corresponding fasta file
+**start** - starting position of the feature.  
+**end** - ending position of the feature
+**name** - name of the feature
+**score** - A score between 0 and 1000.  This was used to color features in the genome browser different shades.  As a default we use 1000.
+**strand** - strand of the feature, either "+" or "-".
