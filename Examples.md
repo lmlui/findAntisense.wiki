@@ -1,0 +1,12 @@
+Example files are in the "Examples" folder.  The Examples folder contains the fasta and bed files of the mature ribosomal RNAs from _Pyrobaculum calidifontis_.
+
+Basic use:    
+    python findAntisense.py <sequence query> <fasta file of targets> <bed file containing genomic positions of targets>
+
+Examples
+
+This will out put a file called "GGTGTTTCTAAG.results.txt" with the targets: 
+    python findAntisense.py "GGTGTTTCTAAG" Examples/pca.rRNA.mature.fasta Examples/pca.rRNA.mature.bed
+
+To name the output file, output to standard out and pipe to the desired file name:
+    python findAntisense.py "GGTGTTTCTAAG" Examples/pca.rRNA.mature.fasta Examples/pca.rRNA.mature.bed -i > example.out
