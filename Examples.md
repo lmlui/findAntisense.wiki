@@ -1,4 +1,4 @@
-Example files are in the "Examples" folder.  The Examples folder contains the fasta and bed files of the mature ribosomal RNAs from _Pyrobaculum calidifontis_.
+Example files are in the "Examples" folder.  The Examples folder contains the fasta and [BED files](https://github.com/lmlui/findAntisense/wiki/Bed-files) of the mature ribosomal RNAs from _Pyrobaculum calidifontis_.
 
 Basic use:    
 
