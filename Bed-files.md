@@ -6,7 +6,7 @@ Each line of a bed file should look like this:
 
     chr start stop name score strand 
 
-**chr** - name of the chromosome or scaffold.  !! This should match the names in the corresponding fasta file
+**chr** - name of the chromosome or scaffold.  This should match the names in the corresponding fasta file
 
 **start** - starting position of the feature.  
 
